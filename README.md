@@ -10,7 +10,7 @@ I'm a full-stack developer on [PAKA](https://paka.ai), an AI agent for businesse
 
 ### Baluwa Labs
 
-[Baluwa Labs](https://baluwalabs.com) is my own app brand. These Android apps are in development and not on Google Play yet:
+I'm a co-founder of [Baluwa Labs](https://baluwalabs.com), which builds simple Android apps for everyday tasks. These are in development and not on Google Play yet:
 
 | App | What it does |
 | --- | --- |
@@ -32,7 +32,7 @@ GymKhata and LenaDena are built to work offline: data is saved on the phone firs
 
 ## About the repositories here
 
-My current work is in private repositories. Most of the public ones are from 2022 and 2023, when I was learning web development.
+My current work is in private repositories. The public project here, [react-dashboard](https://github.com/yogeshyadavas/react-dashboard), is from 2023, when I was learning web development.
 
 ## Contact
 
